@@ -1,4 +1,4 @@
-# The Inker (test version)
+# Six Pages to Live (test version)
 
 The full game, all six chapters, for friends who are testing it. Please don't share the link further. This page closes before the game goes on sale.
 
